@@ -8,11 +8,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'site/docs/.vitepress/theme/changelog.json')
 RAW = os.path.join(ROOT, '.changelog/raw.json')
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36'
-PC_RSS = 'https://x.ai/changelog/bot/rss.xml'
+PC_RSS = 'https://grok.com/product/bot/changelog/rss.xml'
 IOS_PAGE = 'https://apps.apple.com/us/app/grok-bot/id6794501026'
 IOS_LOOKUP = 'https://itunes.apple.com/lookup?id=6794501026'
 PLAY = 'https://play.google.com/store/apps/details?id=ai.x.grok.bot&hl=en'
-MODEL = 'gemini-3.8-flash-high'
+MODEL = 'gemini-4-neon-high'
 
 
 def get(url):

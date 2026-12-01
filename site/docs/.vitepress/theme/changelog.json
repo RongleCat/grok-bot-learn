@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "ui": {
   "lead": "汇总 Grok Bot 电脑与手机端官方更新，附带铁柱在 X 上的更新解读。",
   "note": "官方条目为中文摘要，具体细节以官方原文为准。",
@@ -11,6 +11,25 @@
   "full": "查看完整中文翻译"
  },
  "official": [
+  {
+   "id": "android-2026-11-30",
+   "platform": "android",
+   "version": "",
+   "date": "2026-11-30",
+   "url": "https://play.google.com/store/apps/details?id=ai.x.grok.bot&hl=en",
+   "title": "Android 常规修复与优化",
+   "points": [
+    "修复 Android 端已知问题并提升整体运行稳定性。"
+   ],
+   "full": [
+    [
+     "",
+     [
+      "修复问题并优化体验"
+     ]
+    ]
+   ]
+  },
   {
    "id": "pc-1.3.0",
    "platform": "pc",
