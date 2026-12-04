@@ -30,8 +30,16 @@ def fetch_pc():
     out = []
     for it in root.iter('item'):
         title = it.findtext('title') or ''
-        m = re.search(r'\(([\d.]+)\)\s*$', title)
-        ver = m.group(1) if m else ''
+        link = it.findtext('link') or ''
+        # Combined RSS now also lists iOS/Android notes; those are not PC versions.
+        if re.search(r'#(android|ios)-', link, re.I) or re.search(r'\((?:Android|iPhone|iOS)\s*[\d.]+\)\s*$', title, re.I):
+            print('fetch_pc skipped mobile item', title, file=sys.stderr)
+            continue
+        m = re.search(r'\((\d+(?:\.\d+)+)\)\s*$', title)
+        if not m:
+            print('fetch_pc skipped no pc version', title, file=sys.stderr)
+            continue
+        ver = m.group(1)
         desc = html.unescape(it.findtext('description') or '')
         sections, cur = {}, 'Notes'
         for tag, body in re.findall(r'<(h3|li)>(.*?)</\1>', desc, re.S):
@@ -129,7 +137,8 @@ def batches(items, cap=40):
     out, cur, n = [], [], 0
     for i in shards:
         c = sum(len(v) for v in i['sections'].values())
-        if cur and n + c > cap:
+        same = any(x['id'] == i['id'] for x in cur)
+        if cur and (n + c > cap or same):
             out.append(cur)
             cur, n = [], 0
         cur.append(i)
