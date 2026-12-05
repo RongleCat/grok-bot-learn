@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "ui": {
   "lead": "汇总 Grok Bot 电脑与手机端官方更新，附带铁柱在 X 上的更新解读。",
   "note": "官方条目为中文摘要，具体细节以官方原文为准。",
@@ -11,6 +11,25 @@
   "full": "查看完整中文翻译"
  },
  "official": [
+  {
+   "id": "ios-1.30.0",
+   "platform": "ios",
+   "version": "1.30.0",
+   "date": "2026-12-04",
+   "url": "https://apps.apple.com/us/app/grok-bot/id6794501026",
+   "title": "iOS 常规修复与体验优化",
+   "points": [
+    "修复 iOS 端已知问题并提升日常运行稳定性。"
+   ],
+   "full": [
+    [
+     "",
+     [
+      "问题修复与体验优化"
+     ]
+    ]
+   ]
+  },
   {
    "id": "pc-1.7.0",
    "platform": "pc",
@@ -88,6 +107,25 @@
       "当连接器的网址以斜杠结尾时，来自该连接器的应用卡片现在可以正常加载；将窗口移动到另一台显示器后，也不再留下大段空白间隙。",
       "你手动设置的技能名称会在 Bot 下次编辑该技能时继续保留。",
       "在 Linux 上，位于 /opt 下且不由任何包管理器管理的安装版本不再推送无法使用的安装包更新，「Settings」中会显示「Updates aren't available on this platform.」。已经通过 apt 或 dnf 更新到最新版本的安装，也不会再因构建时间较早而被标记为「Update required」。"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "android-2026-12-03",
+   "platform": "android",
+   "version": "",
+   "date": "2026-12-03",
+   "url": "https://play.google.com/store/apps/details?id=ai.x.grok.bot&hl=en",
+   "title": "Android 常规修复与优化",
+   "points": [
+    "修复 Android 端已知问题并优化整体使用体验。"
+   ],
+   "full": [
+    [
+     "",
+     [
+      "问题修复与体验优化"
      ]
     ]
    ]
